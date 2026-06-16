@@ -1,1 +1,1 @@
-Prompt generate toàn bộ Flutter App theo đúng backend.
+Prompt generate toàn bộ Flutter App theo đúng backend.git rev-parse --show-superproject-working-tree
