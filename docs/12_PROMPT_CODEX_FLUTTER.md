@@ -1,0 +1,1 @@
+Prompt generate toàn bộ Flutter App theo đúng backend.
